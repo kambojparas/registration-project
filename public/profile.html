@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- =========================
+             HEADER
+        ========================== -->
+
+        <header class="dashboard-header">
+
+            <div>
+                <h1>User Dashboard</h1>
+
+                <p>
+                    Manage your account
+                </p>
+            </div>
+
+
+            <button
+                id="logoutBtn"
+                class="logout-btn"
+            >
+                Logout
+            </button>
+
+        </header>
+
+
+        <!-- =========================
+             PROFILE SECTION
+        ========================== -->
+
+        <section class="card">
+
+            <h2>My Profile</h2>
+
+            <div id="profile">
+
+                <p>Loading profile...</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             UPDATE PROFILE
+        ========================== -->
+
+        <section class="card">
+
+            <h2>Update Profile</h2>
+
+            <form id="updateForm">
+
+                <div class="input-group">
+
+                    <label for="name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="phone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter phone number"
+                        required
+                    >
+
+                </div>
+
+
+                <button type="submit">
+                    Update Profile
+                </button>
+
+            </form>
+
+
+            <p id="updateMessage"></p>
+
+        </section>
+
+        <section class="card">
+
+    <h2>Change Password</h2>
+
+    <form id="passwordForm">
+
+        <div class="input-group">
+
+            <label for="currentPassword">
+                Current Password
+            </label>
+
+            <input
+                type="password"
+                id="currentPassword"
+                name="currentPassword"
+                placeholder="Enter current password"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label for="newPassword">
+                New Password
+            </label>
+
+            <input
+                type="password"
+                id="newPassword"
+                name="newPassword"
+                placeholder="Enter new password"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label for="confirmNewPassword">
+                Confirm New Password
+            </label>
+
+            <input
+                type="password"
+                id="confirmNewPassword"
+                name="confirmNewPassword"
+                placeholder="Confirm new password"
+                required
+            >
+
+        </div>
+
+
+        <p class="password-hint">
+
+            Minimum 8 characters, uppercase,
+            lowercase, number and special character.
+
+        </p>
+
+
+        <button type="submit">
+            Change Password
+        </button>
+
+    </form>
+
+
+    <p id="passwordMessage"></p>
+
+</section>
+
+
+        <!-- =========================
+             SEARCH USERS
+        ========================== -->
+
+        <section class="card">
+
+            <h2>Search Users</h2>
+
+            <form id="searchForm">
+
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search by name or email"
+                    >
+
+                    <button type="submit">
+                        Search
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <div id="searchMessage"></div>
+
+
+            <div id="searchResults">
+
+                <!-- Search results yahan aayenge -->
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             DELETE ACCOUNT
+        ========================== -->
+
+        <section class="danger-card">
+
+            <h2>Danger Zone</h2>
+
+            <p>
+                Deleting your account is permanent.
+            </p>
+
+
+            <button
+                id="deleteBtn"
+                class="delete-btn"
+            >
+                Delete My Account
+            </button>
+
+        </section>
+
+    </div>
+
+
+    <script src="profile.js"></script>
+
+</body>
+
+</html>

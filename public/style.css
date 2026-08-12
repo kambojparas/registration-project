@@ -1,0 +1,568 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+    padding: 30px;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 500px;
+}
+
+
+.form-box {
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+h1 {
+    text-align: center;
+
+    margin-bottom: 8px;
+
+    color: #222;
+}
+
+
+.subtitle {
+    text-align: center;
+
+    color: #777;
+
+    margin-bottom: 25px;
+}
+
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+
+.input-group > label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-weight: bold;
+
+    color: #333;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="password"] {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+input:focus {
+    border-color: #667eea;
+
+    box-shadow:
+        0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+
+.gender-box {
+    display: flex;
+
+    gap: 20px;
+
+    margin-top: 8px;
+}
+
+
+.gender-box label {
+    font-weight: normal;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+}
+
+
+.terms {
+    margin-bottom: 20px;
+
+    font-size: 14px;
+
+    color: #555;
+}
+
+
+.terms input {
+    margin-right: 7px;
+}
+
+
+button {
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #667eea;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+button:hover {
+    background: #5568d8;
+}
+
+
+.login-text {
+    text-align: center;
+
+    margin-top: 20px;
+
+    color: #666;
+}
+
+
+.login-text a {
+    color: #667eea;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+
+.login-text a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .form-box {
+        padding: 25px;
+    }
+
+    .gender-box {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+}
+/* =====================================
+   DASHBOARD
+===================================== */
+
+.dashboard {
+
+    width: 100%;
+
+    max-width: 900px;
+
+    margin: 40px auto;
+
+    padding: 20px;
+}
+
+
+.dashboard-header {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+.dashboard-header h1 {
+
+    text-align: left;
+
+    margin-bottom: 5px;
+}
+
+
+.dashboard-header p {
+
+    color: #777;
+}
+
+
+/* =====================================
+   CARD
+===================================== */
+
+.card {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+.card h2 {
+
+    margin-bottom: 20px;
+
+    color: #333;
+}
+
+
+/* =====================================
+   PROFILE
+===================================== */
+
+.profile-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+
+.profile-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 12px;
+
+    background: #f7f7f7;
+
+    border-radius: 8px;
+}
+
+
+.profile-row span {
+
+    color: #777;
+}
+
+
+.profile-row strong {
+
+    color: #222;
+}
+
+
+/* =====================================
+   SEARCH
+===================================== */
+
+.search-box {
+
+    display: flex;
+
+    gap: 10px;
+}
+
+
+.search-box input {
+
+    flex: 1;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+
+.search-box button {
+
+    width: auto;
+
+    padding: 12px 25px;
+}
+
+
+/* =====================================
+   SEARCH RESULTS
+===================================== */
+
+#searchResults {
+
+    margin-top: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+.user-result {
+
+    border: 1px solid #ddd;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    background: #fafafa;
+}
+
+
+.user-result h3 {
+
+    margin-bottom: 8px;
+
+    color: #333;
+}
+
+
+.user-result p {
+
+    margin: 4px 0;
+
+    color: #666;
+}
+
+
+.no-result {
+
+    text-align: center;
+
+    padding: 20px;
+
+    color: #777;
+}
+
+
+/* =====================================
+   MESSAGES
+===================================== */
+
+.success-message {
+
+    color: green;
+
+    margin-top: 15px;
+
+    font-weight: bold;
+}
+
+
+.error-message {
+
+    color: red;
+
+    margin-top: 15px;
+
+    font-weight: bold;
+}
+
+
+/* =====================================
+   LOGOUT
+===================================== */
+
+.logout-btn {
+
+    width: auto;
+
+    background: #555;
+
+    padding: 10px 20px;
+}
+
+
+.logout-btn:hover {
+
+    background: #333;
+}
+
+
+/* =====================================
+   DANGER ZONE
+===================================== */
+
+.danger-card {
+
+    background: #fff;
+
+    border: 1px solid #ffcccc;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+}
+
+
+.danger-card h2 {
+
+    color: #c00;
+
+    margin-bottom: 10px;
+}
+
+
+.danger-card p {
+
+    color: #666;
+
+    margin-bottom: 15px;
+}
+
+
+.delete-btn {
+
+    width: auto;
+
+    background: #dc3545;
+
+    padding: 12px 20px;
+}
+
+
+.delete-btn:hover {
+
+    background: #b02a37;
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .dashboard {
+
+        margin: 15px auto;
+
+        padding: 10px;
+    }
+
+
+    .dashboard-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+
+    .profile-row {
+
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+
+    .search-box {
+
+        flex-direction: column;
+    }
+
+
+    .search-box button {
+
+        width: 100%;
+    }
+
+}
+
+.password-hint {
+
+    font-size: 12px;
+
+    color: #777;
+
+    margin-top: 6px;
+
+    line-height: 1.5;
+
+}
